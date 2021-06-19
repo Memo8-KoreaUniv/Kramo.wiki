@@ -2,6 +2,16 @@
 
 This User Guide explains basic and advanced features of our memo application, Kramo.
 
+# Pages
+
+## Login Page
+
+## Main Page
+
+## Editor Page
+
+## My Page
+
 # Basic Features
 
 This chapter guides you how to sign in, create memos, edit memos, and delete memos.
@@ -42,7 +52,7 @@ This chapter guides you how to sign in, create memos, edit memos, and delete mem
 
 This chapter guides you how to categorize memos and utilize history features of each memo.
 
-## View Memo by Category
+## Filter Memos by Category
 
 ## Add a Category
 
