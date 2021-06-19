@@ -30,7 +30,11 @@ This chapter demonstrates each page and explains User Interfaces.
 
 ## Editor Page
 
+![editor-page]()
+
 ## My Page
+
+![my-page]()
 
 * My Info
 * [수정모드] button
