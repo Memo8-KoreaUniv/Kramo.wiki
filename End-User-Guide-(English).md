@@ -4,6 +4,8 @@ This User Guide explains basic and advanced features of our memo application, Kr
 
 # Pages
 
+This chapter demonstrates each page and explains User Interfaces.
+
 ## Login Page
 
 ## Main Page
