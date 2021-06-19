@@ -8,11 +8,32 @@ This chapter demonstrates each page and explains User Interfaces.
 
 ## Login Page
 
+![login-page]()
+
+* [네이버 아이디로 로그인] button
+* [네이버 계정 만들기] button
+
 ## Main Page
+
+![main-page]()
+
+* [🔎] button
+* User Info
+* Categories
+* [+ 추가] button
+* [>]/[<] button
+* Memo
+  * [📌] button
+  * [📂] button
+  * [🖋] button
+  * [🗑] button
 
 ## Editor Page
 
 ## My Page
+
+* My Info
+* [수정모드] button
 
 # Basic Features
 
@@ -25,6 +46,10 @@ This chapter guides you how to sign in, create memos, edit memos, and delete mem
 2. Click the [네이버 아이디로 로그인] button.
 
 3. Enter your Naver ID and password.
+
+## View a Memo
+
+1. Click the [📂] button.
 
 ## Add a Memo
 
