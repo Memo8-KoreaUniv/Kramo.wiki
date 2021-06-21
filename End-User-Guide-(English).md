@@ -137,6 +137,24 @@ This chapter guides you how to categorize memos and utilize history features of 
 
 # FAQs
 
+Q. Is this service free? 
+
+A. Yes, Kramo is free for everyone.
+
+Q. How do you protect personal information?
+
+A. Kramo may collect the minimal information needed for service operation (name, nickname, e-mail, phone number). 
+* No additional information is collected.
+* The login process is using OAuth 2.0 for API authentication and authorization.
+
+Q. What is the maximum number of memos?
+
+A. There is no limitation regarding the size and number of memos.
+
+Q. Do I have to allow location services?
+
+A. Yes, our record of place and weather is available only if your current location is provided.
+
 # About the Documentation
 
 Kramo ©2021. All Rights Reserved.
