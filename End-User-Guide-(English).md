@@ -15,7 +15,7 @@ This chapter demonstrates each page and explains User Interfaces.
 
 ## Main Page
 
-![main-page](https://user-images.githubusercontent.com/52960121/122702791-1cc6a680-d28b-11eb-89bf-cc2c585c8672.png)
+![main-page](https://user-images.githubusercontent.com/52960121/122749486-5f5aa400-d2c8-11eb-9c4b-b298d833139e.png)
 
 * Header
   * [🔎] button
@@ -34,7 +34,7 @@ This chapter demonstrates each page and explains User Interfaces.
 
 ## Editor Page
 
-![image](https://user-images.githubusercontent.com/28820058/122715617-17c22100-d2a4-11eb-975e-886cd276f742.png)
+![image](https://user-images.githubusercontent.com/52960121/122749553-70a3b080-d2c8-11eb-8001-f44c25fd5272.png)
 
 * Category select box
 * [Cancel] button
@@ -67,9 +67,13 @@ This chapter guides you how to sign in, create memos, edit memos, and delete mem
 
 ## View a Memo
 
+![main-viewmemo](https://user-images.githubusercontent.com/52960121/122749629-8618da80-d2c8-11eb-8ee4-ca9636a7bb21.gif)
+
 1. On the [**main** page](#main-page), Click the [👁] button in each memo.
 
 ## Add a Memo
+
+![main-addmemo](https://user-images.githubusercontent.com/52960121/122749666-8f09ac00-d2c8-11eb-8e59-3d96da86d5b4.gif)
 
 1. On the [**main** page](#main-page), Click the [+] button.
 
@@ -79,6 +83,8 @@ This chapter guides you how to sign in, create memos, edit memos, and delete mem
 
 ## Add a Memo Using Editor
 
+![main-addmemo-editor](https://user-images.githubusercontent.com/52960121/122749740-a5176c80-d2c8-11eb-9f14-5eed6f76b5e5.gif)
+
 1. On the [**main** page](#main-page), Click the [📝] button.
 
 2. Write a memo on the [**Editor** page](#editor-page).
@@ -87,9 +93,13 @@ This chapter guides you how to sign in, create memos, edit memos, and delete mem
 
 ## Pin a Memo
 
+![main-pinmemo](https://user-images.githubusercontent.com/52960121/122749797-b82a3c80-d2c8-11eb-9d41-b12d576bdd97.gif)
+
 1. On the [**main** page](#main-page), Click the [📌] button in each memo.
 
 ## Edit a Memo
+
+![main-editmemo](https://user-images.githubusercontent.com/52960121/122749849-c9734900-d2c8-11eb-8bd4-84e8c604a82c.gif)
 
 1. On the [**main** page](#main-page), Click the [🖋] button in each memo.
 
@@ -98,6 +108,8 @@ This chapter guides you how to sign in, create memos, edit memos, and delete mem
 3. Click the [OK] button to save a memo.
 
 ## Delete a Memo
+
+![main-deletememo](https://user-images.githubusercontent.com/52960121/122749909-db54ec00-d2c8-11eb-8aea-411e54a6cdc0.gif)
 
 1. On the [**main** page](#main-page), Click the [🗑] button in each memo.
 
