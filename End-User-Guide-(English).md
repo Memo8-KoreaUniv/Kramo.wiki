@@ -34,7 +34,7 @@ This chapter demonstrates each page and explains User Interfaces.
 
 ## Editor Page
 
-![editor-page](https://user-images.githubusercontent.com/52960121/122702424-534ff180-d28a-11eb-98ae-d92cc8c93395.png)
+![image](https://user-images.githubusercontent.com/28820058/122715617-17c22100-d2a4-11eb-975e-886cd276f742.png)
 
 * Category select box
 * [Cancel] button
