@@ -119,9 +119,13 @@ This chapter guides you how to categorize memos and utilize history features of 
 
 ## Filter Memos by Category
 
+![category-toggle](https://user-images.githubusercontent.com/52960121/122750656-bf9e1580-d2c9-11eb-94f9-e5ac1603ea6f.gif)
+
 1. On the left side of the [**main** page](#main-page), click the category name you want to see.
 
 ## Add a Category
+
+![add-category](https://user-images.githubusercontent.com/52960121/122750739-db092080-d2c9-11eb-9dcf-01c4b18b2430.gif)
 
 1. On the left side of the [**main** page](#main-page), click the [+] button.
 
@@ -131,6 +135,8 @@ This chapter guides you how to categorize memos and utilize history features of 
 
 ## Delete a Category
 
+![delete-category](https://user-images.githubusercontent.com/52960121/122750759-e1979800-d2c9-11eb-9dd7-dd4dc42c4a12.gif)
+
 1. Click the [🗑] button on the top of the main page.
     * It only appears when you [filter memos by category](#filter-memos-by-category).
 
@@ -138,9 +144,13 @@ This chapter guides you how to categorize memos and utilize history features of 
 
 ## View Histories of Each Memo
 
+![view-history](https://user-images.githubusercontent.com/52960121/122750805-f2480e00-d2c9-11eb-934c-535c38badd13.gif)
+
 1. On the right side (timeline) of the [**editor** page](#editor-page), you can see histories of each memo.
 
 ## Rollback
+
+![rollback-history](https://user-images.githubusercontent.com/52960121/122750842-fd9b3980-d2c9-11eb-902f-308f76f0da2a.gif)
 
 1. On the right side (timeline) of the [**editor** page](#editor-page), click the history you want to get back to.
 
